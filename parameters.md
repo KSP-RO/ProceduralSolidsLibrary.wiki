@@ -1,4 +1,4 @@
-(i) = input, (o) = output, (?) = not decided, pick one as input, rest as output
+(i) = input, (o) = output, (?) = not decided, pick one as input, rest as output (fixed, not togglable)
 
 length (i)
 
