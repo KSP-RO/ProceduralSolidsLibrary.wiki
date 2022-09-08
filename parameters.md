@@ -1,37 +1,35 @@
-(i) = input, (o) = output, (?) = not decided, pick one as input, rest as output (fixed, not togglable)
+## Inputs
 
-length (i)
+length
 
-diameter (i)
+diameter
 
-grain geometry (i)
+grain geometry
 
-casing material (i)
+casing material
 
-nozzle (i)
+nozzle
 
-propellant (i)
+propellant
 
-====
+combustion pressure
 
-combustion pressure (?)
+## Outputs
 
-thrust (?)
+thrust
 
-throat area (?)
+throat area
 
-====
+Isp
 
-Isp (o)
+atmo curve
 
-atmo curve (o)
+mass flow
 
-mass flow (o)
+thrust curve
 
-thrust curve (o)
+dry mass
 
-dry mass (o)
+propellant volume
 
-propellant volume (o)
-
-propellant mass (o)
+propellant mass
