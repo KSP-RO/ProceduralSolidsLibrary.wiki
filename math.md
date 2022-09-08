@@ -37,3 +37,6 @@ $$ V_C = \pi D^2 (D/6 + a/4) - \pi d^2 (d/6 + a/4) $$
 
 where $D$ is the outer diameter, $d$ is the inner diameter and $a$ is the height of the cylinder.
 This volume is used with the density of the casing material to get the dry mass of the pressure vessel; $m_C = V_C \space \rho_C$
+
+Casing thickness is calculated from the max pressure it is designed to handle:
+$$t = \frac{p \space \frac{d}{2} \space s_f}{t_s \space w_e}$$
